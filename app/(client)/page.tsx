@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import HeroSection from '@/components/HeroSection';
 import ProblemSolutionSection from '@/components/ProblemSolutionSection';
 import ProgramsSection from '@/components/ProgramsSection';
+import ABASection from '@/components/ABASection';
 import HowItWorksSection from '@/components/HowItWorksSection';
 import TestimonialsSection from '@/components/TestimonialsSection';
 import CTASection from '@/components/CTASection';
@@ -19,6 +20,7 @@ export default function Home() {
             <HeroSection />
             <ProblemSolutionSection />
             <ProgramsSection />
+            <ABASection />
             <HowItWorksSection />
             <TestimonialsSection />
             <CTASection />

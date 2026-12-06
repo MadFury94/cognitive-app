@@ -271,6 +271,7 @@ export const footerContent = {
         { label: 'Speech Disorders', href: '/services/speech' },
         { label: 'Dyspraxia', href: '/services/dyspraxia' },
         { label: 'Learning Delays', href: '/services/learning-delays' },
+        { label: 'ABA Therapy', href: '/services/aba' },
     ],
 };
 
