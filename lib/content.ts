@@ -261,6 +261,7 @@ export const footerContent = {
     quickLinks: [
         { label: 'About Us', href: '/about' },
         { label: 'Our Programs', href: '/programs' },
+        { label: 'Shop', href: '/shop' },
         { label: 'Success Stories', href: '/stories' },
         { label: 'Contact Us', href: '/contact' },
     ],
